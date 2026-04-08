@@ -1,0 +1,2 @@
+Checkout terminal to week5
+# uv run evaluator.py

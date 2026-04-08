@@ -1,0 +1,14 @@
+day1.ipynb
+    Experiment different models using openai and have a look at langchain and llmlite
+
+day2.ipynb
+    Basic understanding of gradio
+
+day3.ipynb
+    Developing a chatbot with gradio and openai
+
+day4.ipynb
+    Custom tool calling
+
+day5.ipynb
+    image generation, text to voice conversion, and gradio custom UI which will create image and voice of response

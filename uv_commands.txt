@@ -1,0 +1,21 @@
+Check version on uv
+    uv --version
+
+uv installation guide:
+    https://docs.astral.sh/uv/getting-started/installation/
+
+Upgrade uv to latest version
+    uv self update
+
+Use the pyproject.toml (for dependencies) and uv.lock (for exact versions)
+    uv sync
+
+Checkout to an crewai environment (agents):
+    python -m venv agents - for creating "agents" environment using simple python
+    uv venv agents - for creating environment using uv
+    source agents/bin/activate - for activating environment
+
+
+CHECK COMPLETE STEPs TO CREATE VIRTUAL ENVIRONMENTS without using uv:
+/ve_in_python.png
+
